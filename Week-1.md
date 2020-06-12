@@ -8,10 +8,6 @@ ALL questions posted in the <a href="https://courses.codepath.com/courses/advanc
 * <a href="https://leetcode.com/problems/add-two-numbers">Add two numbers (LSF)</a>
 * <a href="https://leetcode.com/problems/odd-even-linked-list">Odd Even Linked Lists</a>
 
-## in-class questions:
-* <a href="https://leetcode.com/problems/swap-nodes-in-pairs/">Swap nodes in pairs</a>
-* <a href="https://leetcode.com/problems/rotate-list/description/">Rotate List</a>
-
 ## post-session questions:
 
 * <a href="https://leetcode.com/problems/merge-two-sorted-lists">Merge Two Sorted Lists </a>
