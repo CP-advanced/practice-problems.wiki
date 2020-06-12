@@ -1,0 +1,1 @@
+Remember, all information on this page is derived from the main <a href="https://courses.codepath.com/courses/advanced_software_eng/pages/bootcamp_structure">Advanced Software Engineering CodePath Course!</a>
