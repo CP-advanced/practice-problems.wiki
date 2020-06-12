@@ -23,5 +23,5 @@ ALL questions posted in the <a href="https://courses.codepath.com/courses/advanc
 * <a href="https://leetcode.com/problems/reorder-list">Reorder list </a>
 * <a href="https://leetcode.com/problems/merge-k-sorted-lists/">Merge k sorted lists </a>
 
-## hackerrank assessment is required for advanced students, want to attempt it?
+## hackerrank assessment (not required for observers)
 <a href="http://hr.gs/codepath-linked-lists">HackerRank</a>
