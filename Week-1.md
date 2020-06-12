@@ -1,4 +1,4 @@
-ALL questions posted in the <a href="https://courses.codepath.com/courses/advanced_software_eng/unit/1#!overview>"Week 1 Overview</a>, but repeated here for quick reference.
+ALL questions posted in the <a href="https://courses.codepath.com/courses/advanced_software_eng/unit/1#!overview">Week 1 Overview</a>, but repeated here for quick reference.
 
 ## warm up questions:
 
